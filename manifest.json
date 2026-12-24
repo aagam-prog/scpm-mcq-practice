@@ -1,0 +1,16 @@
+{
+  "name": "CA Final SCPM — Case Scenario MCQ Practice",
+  "short_name": "SCPM Practice",
+  "description": "Chapter-wise CA Final SET B (SCPM) Case Scenario MCQ Practice Tool",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
